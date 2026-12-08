@@ -31,7 +31,9 @@
 |Практические занятия 25-26|[Ссылка](docs/week-13)|
 |Практические занятия 27-28|[Ссылка](docs/week-14)|
 
-Видео: https://dzen.ru/video/watch/69e75db7bb434f1d10ce9349
+**Видео:** [Смотреть демонстрацию проекта на Дзене](https://dzen.ru/video/watch/69e75db7bb434f1d10ce9349)
 
+---
 
-
+### Продолжение разработки (7 семестр)
+Дальнейшая разработка веб-сервиса **TrackTribe** в седьмом семестре ведётся в новом репозитории: [tracktribe-workspace](https://github.com/A1awes/tracktribe-workspace)
